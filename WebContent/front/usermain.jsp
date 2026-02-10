@@ -24,6 +24,7 @@
         <a href="${pageContext.request.contextPath}/UserServlet?method=userreport" target="maincontent"><input id="document" type="button" value="我的报告" class="btn btn-primary"></a>
         <a href="${pageContext.request.contextPath}/UserServlet?method=testonline" target="maincontent"><input id="upload" type="button" value="在线评估" class="btn btn-primary"></a>
         <a href="${pageContext.request.contextPath}/UserServlet?method=adminlist" target="maincontent"><input id="score" type="button" value="咨询师库" class="btn btn-primary"></a>
+        <a href="${pageContext.request.contextPath}/front/user-management-prototype.jsp" target="maincontent"><input id="userPrototype" type="button" value="用户管理原型" class="btn btn-primary"></a>
         <a href="${pageContext.request.contextPath}/UserServlet?method=mybill" target="maincontent"><input id="logoutUser" type="button" value="我的账户" class="btn btn-primary"></a>
     </div>
 </div>
